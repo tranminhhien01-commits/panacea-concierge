@@ -1,0 +1,107 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07597772",
+          "briefTitle": "Preliminary Trial of SNA014 for Pancreatic Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "descriptionModule": {
+          "briefSummary": "68Ga labeled Claudin 18.2 contrast agent combined with PET/CT for pancreatic cancer"
+        },
+        "designModule": {
+          "phases": [
+            "EARLY_PHASE1"
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged between 18 and 75 years (inclusive);\n2. Possessing legal capacity, voluntarily participating in this clinical trial, and having signed the informed consent form (ICF);\n3. Patients with a confirmed diagnosis of pancreatic cancer whose tumours are suitable for Claudin-18.2 testing;\n4. Results of gastroscopy, CT, MRI or PET-CT scans performed within the past month (if available);\n5. Pathology test results from within the past year;\n\nExclusion Criteria:\n\n1. Patients with other clearly diagnosed malignant tumours;\n2. Patients with uncontrolled severe infections, or those with other serious comorbidities;\n3. Patients with a life expectancy of \u22643 months;\n4. Pregnant or breastfeeding patients, and patients of childbearing potential who refuse to use appropriate contraception during the trial;\n5. Patients deemed unsuitable for participation in this study by the investigator."
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05451901",
+          "briefTitle": "Immediate Necrosectomy vs. Step-up Approach for Walled-off Necrosis"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "descriptionModule": {
+          "briefSummary": "Walled-off necrosis (WON) is a pancreatic fluid collection, which contains necrotic tissue after four weeks of the onset of acute pancreatitis. Interventions are required to manage patients with infected WON, for which endoscopic ultrasonography (EUS)-guided drainage has become a first-line treatment modality. For patients who are refractory to EUS-guided drainage, the step-up treatment including endoscopic necrosectomy (EN) and/or additional drainage is considered to subside the infection. Recent evidence suggests that EN immediately after EUS-guided drainage may shorten treatment duration without increasing adverse events. In this randomized trial, the investigators will compare treatment duration between EN immediately after EUS-guided drainage versus the step-up approach in patients with symptomatic WON."
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with WON defined according to the revised Atlanta classification\n* The longest diameter of WON is 4 cm or larger\n* Patients with at least one out of the following conditions; signs of infection, gastrointestinal symptoms, abdominal symptoms, obstructive jaundice\n* Patients who need drainage for WON\n* Age of 18 years or older\n* Patients or their representatives provide informed consent\n* Patients who visit or are hospitalized at the participating institutions\n\nExclusion Criteria:\n\n* WON inaccessible by EUS-guided approach\n* AXIOS stent has already been placed into the WON prior to the enrollment\n* Severe coagulopathy; Platelet count \\< 50,000/mm3 or prothrombin time international normalized ratio (PT-INR) \\>1.5\n* Patients on antithrombotic agents which cannot be managed according to the \"guideline for gastroenterological endoscopy in patients undergoing antithrombotic treatment (Dig Endosc. 2014 Jan;26(1):1-14.)\"\n* Patients who cannot tolerate endoscopic procedures\n* Pregnant women\n* Patients considered inappropriate for inclusion by investigators"
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03637569",
+          "briefTitle": "The Relationship Between Triceps Skinfold and Overall Survival of Pancreas, Bile Duct, Gallbladder Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "descriptionModule": {
+          "briefSummary": "In this study, the investigators aim to demonstration of relationship between triceps skinfold thickness and overall survival of pancreatic cancer, cholangiocarcinoma and GB cancer."
+        },
+        "designModule": {},
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Newly diagnosed pancreatic, bile duct or gallbladder cancer patients, undergoing therapeutic management (including surgery, chemotherapy or palliative care).\n* Age above 18 years old\n\nExclusion Criteria:\n\n* Other malignant disease\n* Underlying intestinal disease that cause absorprtion disorder\n* Underlying psychiatric disorder such as eating disorder (bulimia, anorexia)"
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06149546",
+          "briefTitle": "Exploring the Impact of a Multi-modal Nutritional Intervention in Patients Undergoing Chemotherapy for Pancreatic Cancer (FEED Trial)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "descriptionModule": {
+          "briefSummary": "The study will examine if a multi-modal nutritional care package, with or without resistance training delivered with neoadjuvant chemotherapy, is effective at preventing loss of muscle strength during neoadjuvant chemotherapy for pancreatic cancer. There are two arms in this study: Control Arm will receive standard dietetic care and be prescribed standard pancreatic enzyme replacement therapy and oral nutritional supplement drinks with their neoadjuvant chemotherapy. The intervention Arm will have 3 additional dietitian visits and 6 physiotherapist visits that the control group will not."
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Ability to give signed informed consent and willing and able to comply with the protocol.\n2. Patients aged 18 years and above.\n3. Patients with newly diagnosed, pathologically confirmed pancreatic ductal adenocarcinoma who will undergo neoadjuvant chemotherapy following formal MDT assessment at St Vincent's University Hospital, specifically FOLFIRINOX or Gemcitabine with Nab-Paclitaxel (and/or any additional therapy regimen approved by NCCP).\n4. Patients have CT scan available and suitable for body composition analysis within 8 weeks prior to randomisation.\n5. Patients have adequate upper limb dexterity to allow assessment of hand grip strength.\n\nExclusion Criteria:\n\n1. Patients who are unable to consume oral diet and require prolonged enteral and/or parenteral nutritional support.\n2. Patient with any significant history of non-compliance to medical treatments or with inability to grant reliable informed consent.\n3. Patients who can/will not consume fish and pork products due to allergy, intolerance, religious beliefs, or dietary preferences.\n4. Patients with known blood clotting disorders, e.g antiphospholipid syndrome, factor V Leiden syndrome, haemophilia /any liver disease which has progressed to liver cirrhosis where prolonged fish oil supplementation is unsafe.\n5. Patients with uncontrolled hypertension (BP \\>180/110 mm Hg) which prohibits exercise.\n6. Patients with muscle wasting disorders, e.g. paraplegia, motor neuron disease, Duchenne muscular dystrophy, multiple sclerosis.\n7. Women who are pregnant or breastfeeding due to differing nutritional needs and macronutrient metabolism."
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06849063",
+          "briefTitle": "Assessment of the Prognosis of Pancreatic Cancer Patients Using 3D MRE"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "descriptionModule": {
+          "briefSummary": "Pancreatic ductal adenocarcinoma (PDAC), representing 85-95% of pancreatic cancers, is a highly lethal malignancy with a dismal 5-year survival rate below 8%. Emerging evidence highlights the critical need for non-invasive imaging biomarkers to stratify prognosis and guide therapeutic strategies. Notably, the biomechanical properties of PDAC-associated extracellular matrix (ECM), characterized by extensive interstitial fibrosis, are intrinsically linked to tumorigenesis, progression, and metastatic dissemination. Three-dimensional magnetic resonance elastography (3D-MRE), as an advanced imaging modality, enables precise quantification of tissue shear stiffness in both normal pancreatic parenchyma and neoplastic lesions. Significantly, the biomechanical heterogeneity captured by MRE holds untapped potential to serve as a prognostic biomarker for PDAC. Despite its technical merits, no studies to date have systematically explored MRE-derived imaging signatures in predicting PDAC survival outcomes or therapeutic responses, underscoring a pivotal gap in translational oncology research."
+        },
+        "designModule": {},
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. granting of written informed consent\n2. age \u226518 years\n3. no history of extrapancreatic malignancy\n4. no preoperative biliary drainage\n5. definitive histologic evidence of PDAC in excisional biopsy\n6. with no less than three months of postoperative mortality or six months of follow- up\n\nExclusion Criteria:\n\n1. inability to re-review of tissue specimens\n2. unacceptable estimates of MRE parameters, specifically invalid wave data during postprocessing, inconsistent breath-holdings, intolerable pain, and MRE hardware disconnection\n3. tumor diameters \\<1.0 cm\n4. withdrawal/dropout during follow-up"
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp0VoC5tarumpOQJJxsYfGh1Pg"
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-04-28"
+  },
+  "results": [
+    {
+      "term": "FATIGUE",
+      "count": 38024
+    },
+    {
+      "term": "DYSPNOEA",
+      "count": 31827
+    },
+    {
+      "term": "NAUSEA",
+      "count": 31450
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 31179
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 26655
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 26448
+    },
+    {
+      "term": "HEADACHE",
+      "count": 23505
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 22998
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 22149
+    },
+    {
+      "term": "FALL",
+      "count": 21721
+    }
+  ],
+  "_license_notice": "Data provided by openFDA. Please review the licensing terms at https://open.fda.gov/license/"
+}

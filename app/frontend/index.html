@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panacea Concierge - Secure Personal Health Assistant</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Vanilla CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glow-bg-1"></div>
+    <div class="glow-bg-2"></div>
+    
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved logo-icon"></i>
+                <span class="logo-text">PANACEA <span class="logo-sub">CONCIERGE</span></span>
+            </div>
+            <div class="security-status" id="security-status">
+                <span class="pulse-dot green"></span>
+                <span class="status-text">Security: AES-GCM Secured</span>
+            </div>
+        </header>
+
+        <!-- Tabs Navigation -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="profile-vault">
+                <i class="fa-solid fa-vault"></i> Profile Vault
+            </button>
+            <button class="tab-btn" data-tab="agent-workspace">
+                <i class="fa-solid fa-network-wired"></i> Agent Workspace
+            </button>
+            <button class="tab-btn" data-tab="matched-trials">
+                <i class="fa-solid fa-flask-vial"></i> Matched Trials
+            </button>
+            <button class="tab-btn" data-tab="drug-safety">
+                <i class="fa-solid fa-triangle-exclamation"></i> Drug Safety
+            </button>
+        </nav>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            
+            <!-- Tab: Profile Vault -->
+            <section class="tab-panel active" id="profile-vault">
+                <div class="grid-2">
+                    <!-- Profile Input Form -->
+                    <div class="card glass">
+                        <h2><i class="fa-solid fa-user-injured title-icon"></i> Patient Profile</h2>
+                        <p class="subtitle">Complete your profile to customize agent search parameters.</p>
+                        <form id="profile-form">
+                            <div class="form-group">
+                                <label for="patient-name">Full Name (PII)</label>
+                                <input type="text" id="patient-name" placeholder="e.g. Jane Doe" required>
+                            </div>
+                            <div class="grid-2-form">
+                                <div class="form-group">
+                                    <label for="patient-age">Age</label>
+                                    <input type="number" id="patient-age" placeholder="e.g. 45" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="patient-gender">Gender</label>
+                                    <select id="patient-gender">
+                                        <option value="ALL">All / Not Specified</option>
+                                        <option value="FEMALE">Female</option>
+                                        <option value="MALE">Male</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="patient-conditions">Medical Conditions & Symptoms</label>
+                                <textarea id="patient-conditions" rows="3" placeholder="e.g. Pancreatic cancer, abdominal pain, fatigue..." required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="patient-drugs">Current Medications</label>
+                                <input type="text" id="patient-drugs" placeholder="e.g. Metformin, Aspirin">
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Vault Encryption Controls -->
+                    <div class="card glass-premium">
+                        <h2><i class="fa-solid fa-key title-icon"></i> Encrypted Vault Storage</h2>
+                        <p class="subtitle">Your health details are encrypted locally using AES-GCM.</p>
+                        
+                        <div class="vault-info">
+                            <div class="vault-status-indicator">
+                                <i class="fa-solid fa-lock vault-icon locked" id="vault-lock-icon"></i>
+                                <div class="vault-status-text">
+                                    <h4 id="vault-status-title">Vault Locked</h4>
+                                    <p id="vault-status-desc">No profile decrypted in memory.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="vault-passphrase">Vault Passphrase</label>
+                            <input type="password" id="vault-passphrase" placeholder="Enter secure password to lock/unlock" required>
+                        </div>
+
+                        <div class="button-group">
+                            <button class="btn btn-primary" id="btn-save-profile">
+                                <i class="fa-solid fa-lock-open"></i> Encrypt & Save Profile
+                            </button>
+                            <button class="btn btn-secondary" id="btn-load-profile">
+                                <i class="fa-solid fa-key"></i> Decrypt & Load Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Agent Workspace -->
+            <section class="tab-panel" id="agent-workspace">
+                <div class="grid-3-1">
+                    <!-- Left: Agent Prompts & Controls -->
+                    <div class="card glass flex-column">
+                        <h2><i class="fa-solid fa-robot title-icon"></i> Agent Orchestrator</h2>
+                        <p class="subtitle">Input your medical search query. The Orchestrator will run symptoms triage, filter PII, query clinical trial matching and pull safety reports.</p>
+                        
+                        <div class="form-group flex-grow">
+                            <label for="agent-query">Direct Health Query / Symptom Description</label>
+                            <textarea id="agent-query" rows="6" placeholder="Describe symptoms, diagnosed conditions, and target drug questions here. PII will be automatically scrubbed."></textarea>
+                        </div>
+                        
+                        <button class="btn btn-accent btn-large" id="btn-run-agent">
+                            <i class="fa-solid fa-circle-play"></i> Run Orchestrator Agent
+                        </button>
+                    </div>
+
+                    <!-- Right: Agent Logs & Redaction Visualizer -->
+                    <div class="card glass flex-column console-card">
+                        <div class="console-header">
+                            <h3><i class="fa-solid fa-terminal"></i> Security & Agent Logs</h3>
+                            <button class="btn-clear" id="btn-clear-logs">Clear</button>
+                        </div>
+                        <div class="console-body" id="agent-console">
+                            <div class="log-entry system">System initialized. Waiting for agent execution...</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Matched Trials -->
+            <section class="tab-panel" id="matched-trials">
+                <div class="card glass">
+                    <h2><i class="fa-solid fa-vials title-icon"></i> Matching Clinical Trials</h2>
+                    <p class="subtitle">Trials recruiting for conditions identified in your profile/query. Click any trial row to view description and full Eligibility Criteria.</p>
+                    
+                    <div class="table-container">
+                        <table class="table" id="trials-table">
+                            <thead>
+                                <tr>
+                                    <th>NCT ID</th>
+                                    <th>Title</th>
+                                    <th>Phase</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="no-data">
+                                    <td colspan="5">No trial matches yet. Run the orchestrator agent to query.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Drug Safety -->
+            <section class="tab-panel" id="drug-safety">
+                <div class="card glass">
+                    <h2><i class="fa-solid fa-triangle-exclamation title-icon"></i> Drug Safety & Side Effects Analyzer</h2>
+                    <p class="subtitle">Statistical adverse reaction profiles derived from openFDA database reports for matched drugs.</p>
+                    
+                    <div class="grid-2" id="safety-dashboard">
+                        <!-- Left: Safety Analysis Summary -->
+                        <div class="fda-info-card">
+                            <h3><i class="fa-solid fa-circle-info"></i> openFDA Event Reporting</h3>
+                            <p>Adverse event reports represent raw consumer and physician logs submitted directly to the FDA. The safety profile below details the most frequent occurrences.</p>
+                            <div id="safety-summary-text" class="safety-desc-placeholder">
+                                No adverse event summary matches. Query a drug in the workspace to view.
+                            </div>
+                        </div>
+                        
+                        <!-- Right: Visual Side Effect Grid -->
+                        <div class="side-effects-chart">
+                            <h3>Top Reported Adverse Events</h3>
+                            <div class="chart-bars" id="reaction-chart-container">
+                                <div class="chart-placeholder-text">Run the Orchestrator to compile drug safety.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Panacea Concierge is an educational AI agent system designed for the Intensive Vibe Coding Capstone Project. Data source terms apply.</p>
+        </footer>
+    </div>
+
+    <!-- Vanilla Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
